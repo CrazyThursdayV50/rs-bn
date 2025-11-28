@@ -1,0 +1,15 @@
+[package]
+name = "macros"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+# 用于解析 Rust 语法树 (Abstract Syntax Tree)
+syn = { version = "2.0", features = ["full"] }
+# 用于方便地生成 Rust 代码
+quote = "1.0"
+# 用于错误处理，虽然在这个例子中不是必需的，但在复杂的宏中很有用
+proc-macro2 = "1.0"

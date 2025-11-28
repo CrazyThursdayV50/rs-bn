@@ -1,0 +1,18 @@
+[package]
+name = "apis"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+utils = { path = "../utils" }
+models = { path = "../models" }
+
+base64 = "0.22.1"
+chrono = "0.4.42"
+ed25519 = { version = "2.2.3", features = ["pkcs8", "pem"] }
+ed25519-dalek = { version = "2.2.0", features = ["pkcs8", "pem"] }
+hmac-sha256 = "1.1.12"
+rsa = { version = "0.9.8", features = ["sha2"] }
+signature = "2.2.0"
+url-escape = "0.1.1"
+hex = "0.4.3"
